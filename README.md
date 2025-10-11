@@ -1,6 +1,6 @@
 ## General
 
-This repo contains code that builds the v8 engine for Android from source by either using GitHub actions or locally
+This repository contains code that builds the v8 engine for Android from source by either using GitHub actions or locally
 
 ## Goals
 
@@ -9,12 +9,12 @@ This repo contains code that builds the v8 engine for Android from source by eit
   * Make the build reproducible by running the process in VMs (e.g. docker)
   * Support armeabi-v7a and arm64-v8a platforms
   * Support easy switching between CI and local running
-  * Support only the v8 configurations needed for my personal projects
+  * Support only v8 configurations needed for my personal projects
 
 ## Non-goals
 
   * Support any platforms other than armeabi-v7a and arm64-v8a
-  * Support multiple configurations which can be helpful to others but not me
+  * Support configurations which can be helpful to others but not me
   * Host built libraries publicly in releases/tags/any other place on GitHub or outside
 
 ## Building the monolithic static library of v8
