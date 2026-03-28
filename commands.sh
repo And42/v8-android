@@ -97,10 +97,6 @@ pushd v8
     gclient sync
     gclient sync --deps=all || true # needed for third_party/catapult. Throws an error but we don't care. Otherwise, v8 config generation fails
 
-    cat MODULE.bazel
-
-    exit 1
-
     echo
     echo "Installing V8 build dependencies"
     echo
@@ -214,6 +210,12 @@ pushd v8
     gn args "out.gn/${OUT_DIR}" --list > "${GN_ARGS_LIST_ARTIFACT}"
     echo "gn args list:"
     cat "${GN_ARGS_LIST_ARTIFACT}"
+    echo
+
+    GN_MODULE_BASEL_ARTIFACT="${ARTIFACTS_DIRECTORY}/MODULE.bazel"
+    cp "MODULE.bazel" "${GN_MODULE_BASEL_ARTIFACT}"
+    echo "MODULE.bazel:"
+    cat "${GN_MODULE_BASEL_ARTIFACT}"
     echo
 
     echo
