@@ -212,6 +212,12 @@ pushd v8
     cat "${GN_ARGS_LIST_ARTIFACT}"
     echo
 
+    GN_MODULE_BASEL_ARTIFACT="${ARTIFACTS_DIRECTORY}/MODULE.bazel"
+    cp "MODULE.bazel" "${GN_MODULE_BASEL_ARTIFACT}"
+    echo "MODULE.bazel:"
+    cat "${GN_MODULE_BASEL_ARTIFACT}"
+    echo
+
     echo
     echo "Building v8"
     echo
