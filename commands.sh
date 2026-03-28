@@ -97,6 +97,10 @@ pushd v8
     gclient sync
     gclient sync --deps=all || true # needed for third_party/catapult. Throws an error but we don't care. Otherwise, v8 config generation fails
 
+    cat MODULE.bazel
+
+    exit 1
+
     echo
     echo "Installing V8 build dependencies"
     echo
